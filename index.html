@@ -257,30 +257,6 @@ color: var(--muted);
 font-size: 15px;
 }
 
-.projects {
-background: var(--black);
-}
-
-.project-placeholder {
-margin-top: 35px;
-display: grid;
-grid-template-columns: repeat(2, 1fr);
-gap: 18px;
-}
-
-.project-box {
-min-height: 190px;
-background: linear-gradient(135deg, #292922, #1a1a17);
-border: 1px solid #37352d;
-display: flex;
-justify-content: center;
-align-items: center;
-color: var(--gold);
-letter-spacing: 2px;
-text-transform: uppercase;
-font-size: 12px;
-}
-
 .contact {
 background: var(--dark);
 text-align: center;
@@ -337,8 +313,7 @@ padding: 65px 8%;
 }
 
 .service-grid,
-.why-grid,
-.project-placeholder {
+.why-grid {
 grid-template-columns: 1fr;
 }
 
@@ -366,7 +341,6 @@ padding: 27px;
     <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#services">Services</a>
-    <a href="#projects">Projects</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
@@ -413,63 +387,65 @@ same: quality craftsmanship and work built to last.
 <h2>Our Services</h2>
 
 <p class="intro">
-From the framing behind the walls to the details that
-make a house feel like home, Lost Buck offers
-woodworking and residential construction services.
+Lost Buck was built around a simple idea: take pride in
+your work and build things the right way.
+
+As a locally owned, owner-operated business, every project
+gets personal attention from start to finish. When you work
+with Lost Buck, you're working directly with the craftsman
+responsible for your project.
+
+What started with custom woodworking has grown into
+residential construction and home improvement, with the
+same commitment to quality craftsmanship, attention to
+detail, and work built to last.
 </p>
 
 <div class="service-grid">
 
 <div class="service-card">
 <h3>Residential Construction</h3>
-
 <p>Building and improving the spaces you call home.</p>
-
 <ul>
 <li>Basement framing</li>
-<li>Full basement finishes</li>
+<li>General framing</li>
+<li>Finish carpentry</li>
+<li>Basement finishing</li>
 <li>Home additions</li>
 <li>Remodeling</li>
-<li>Shop framing</li>
+<li>Deck construction</li>
 <li>Residential improvements</li>
 </ul>
 </div>
 
 <div class="service-card">
 <h3>Custom Woodworking</h3>
-
 <p>Custom pieces designed around your space and vision.</p>
-
 <ul>
 <li>Custom furniture</li>
-<li>Built-in shelving</li>
+<li>Built-in shelving and cabinets</li>
 <li>Custom closets</li>
 <li>Hidden storage solutions</li>
-<li>Custom cabinets and shelving</li>
 <li>Specialty woodworking</li>
 </ul>
 </div>
 
 <div class="service-card">
 <h3>Interior Improvements</h3>
-
-<p>Giving existing spaces a fresh start.</p>
-
+<p>Bringing new life to existing spaces.</p>
 <ul>
 <li>Flooring installation</li>
 <li>Interior painting</li>
-<li>Sheetrock work</li>
+<li>Drywall installation and repair</li>
 <li>Trim and finish work</li>
 <li>Closet upgrades</li>
-<li>Interior remodeling</li>
+<li>Interior improvements</li>
 </ul>
 </div>
 
 <div class="service-card">
 <h3>Custom Builds</h3>
-
-<p>Unique projects made to fit your needs.</p>
-
+<p>Unique projects designed and built around your needs.</p>
 <ul>
 <li>Custom storage projects</li>
 <li>Specialty builds</li>
@@ -482,50 +458,31 @@ woodworking and residential construction services.
 </div>
 </section>
 
-<section class="why">
+  <section class="why">
 <div class="section-label">The Lost Buck Difference</div>
 
-<h2>Built On Craftsmanship.</h2>
+<h2>Built on Craftsmanship.</h2>
 
 <div class="why-grid">
 
 <div class="why-item">
-<h3>Attention to Detail</h3>
-<p>We believe the small details matter just as much as the big picture.</p>
+<h3>Personal Attention</h3>
+<p>As an owner-operated business, every project receives direct attention from the craftsman doing the work.</p>
 </div>
 
 <div class="why-item">
-<h3>Quality Work</h3>
-<p>Our goal is to deliver work we're proud to put our name on.</p>
+<h3>Quality Craftsmanship</h3>
+<p>We take pride in doing things right, paying attention to the details, and producing work built to last.</p>
 </div>
 
 <div class="why-item">
-<h3>Built Around You</h3>
-<p>Every project starts with understanding what you want to accomplish.</p>
+<h3>Direct Communication</h3>
+<p>You work directly with the person responsible for your project, from the initial conversation through completion.</p>
 </div>
 
 </div>
 </section>
-
-<section class="projects" id="projects">
-<div class="section-label">Our Work</div>
-
-<h2>Projects & Craftsmanship</h2>
-
-<p class="intro">
-Every project has a purpose. Our project gallery will
-showcase the woodworking and construction work
-completed by Lost Buck.
-</p>
-
-<div class="project-placeholder">
-<div class="project-box">Woodworking Projects</div>
-<div class="project-box">Residential Construction</div>
-<div class="project-box">Custom Built-Ins</div>
-<div class="project-box">Interior Improvements</div>
-</div>
-</section>
-
+  
 <section class="contact" id="contact">
 <div class="section-label">Let's Get Started</div>
 
@@ -538,7 +495,19 @@ hear about it.
 </p>
 
 <div class="contact-details">
-Contact Lost Buck to discuss your project and request an estimate.
+<p>Call or email Lost Buck to discuss your project and request an estimate.</p>
+
+<p>
+<strong>Phone:</strong>
+<a href="tel:3852260330">(385) 226-0330</a>
+</p>
+
+<p>
+<strong>Email:</strong>
+<a href="mailto:Lostbuckconstruction@gmail.com">
+Lostbuckconstruction@gmail.com
+</a>
+</p>
 </div>
 
 <a href="mailto:Lostbuckconstruction@gmail.com" class="button">
